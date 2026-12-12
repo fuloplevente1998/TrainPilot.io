@@ -9,8 +9,8 @@
 <meta property="og:description" content="Plan workouts, track progress and connect optional health data with TrainPilot.">
 <title>TrainPilot</title>
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./styles.css?v=10">
-<script defer src="./site.js?v=8"></script>
+<link rel="stylesheet" href="./styles.css?v=11">
+<script defer src="./site.js?v=9"></script>
 </head>
 <body data-page="home">
 <svg class="icon-sprite" aria-hidden="true">
@@ -51,9 +51,9 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2ZM8.5 13.5 11 16.51 14.5 12l4.5 6H5l3.5-4.5Z"/></svg>
       <span data-i18n="nav.screenshots">Screenshots</span>
     </a>
-    <a href="#trainpilot" class="nav-item">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 7V3.5L18.5 9H13Z"/></svg>
-      <span data-i18n="nav.trainpilot">TrainPilot</span>
+    <a href="#videos" class="nav-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7L8 5Z"/></svg>
+      <span data-i18n="nav.videos">Videos</span>
     </a>
     <a href="./privacy.html" class="nav-item">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V5l-8-3Zm0 18.9c-2.78-1.15-6-5.48-6-9.9V6.3l6-2.25 6 2.25V11c0 4.42-3.22 8.75-6 9.9Z"/></svg>
@@ -88,49 +88,53 @@
         </div>
       </div>
       <h1 data-i18n="home.heroTitle">Training that stays organized.</h1>
-      <p class="lead" data-i18n="home.heroText">TrainPilot combines workout planning, an editable training journal, progress tracking, calendar tools and optional Health Connect integration in one local-first Android app.</p>
+      <p class="lead" data-i18n="home.heroText2">Plan workouts, log every set and follow your progress. Your phone and your watch share one workout and one timer.</p>
       <div class="actions">
         <a class="btn primary" href="#gallery" data-i18n="home.seeApp">See the app</a>
         <a class="btn secondary" href="./privacy.html" data-i18n="home.privacyBtn">Privacy policy</a>
       </div>
     </div>
 
-    <div class="hero-image">
-      <img src="./assets/promo-square.svg" alt="TrainPilot application preview">
+    <div class="stage" aria-label="TrainPilot app on a phone and a Wear OS watch">
+      <div class="ph a"><img src="./assets/app-home.webp" alt="TrainPilot home screen" width="560" height="836"></div>
+      <div class="ph b"><img src="./assets/app-workout.webp" alt="TrainPilot workout tab with quick workouts" width="560" height="848"></div>
+      <div class="wt"><img src="./assets/shot-watch-home.jpg" alt="TrainPilot Wear OS home" width="200" height="200"></div>
     </div>
   </div>
 </section>
 
-<section class="section product-section" id="trainpilot">
-  <div class="wrap product-grid">
-    <article class="product-panel">
-      <div class="product-title">
-        <img src="./assets/logo.jpg" alt="">
-        <div>
-          <span class="eyebrow" data-i18n="home.productEyebrow">TRAINPILOT</span>
-          <h2 data-i18n="home.productTitle">Plan. Train. Track. Improve.</h2>
-        </div>
-      </div>
-      <p class="muted" data-i18n="home.productText">Build custom workout programs, record active sessions, review your history and use optional health signals for additional training context.</p>
-      <p class="muted" data-i18n="home.featureMainText">Core workout data stays on your device unless you explicitly use an optional integration or export. Health Connect and Google features are permission-gated.</p>
-      <div class="actions">
-        <a class="btn primary" href="#support" data-i18n="nav.support">Support</a>
-        <a class="btn secondary" href="./privacy.html" data-i18n="home.dataHandling">How data is handled</a>
-      </div>
-    </article>
-
-    <div class="facts-grid">
-      <div class="fact"><span class="fact-icon"><svg><use href="#i-android"></use></svg></span><div><span data-i18n="home.platform">Platform</span><b>Android + Wear OS</b></div></div>
-      <div class="fact"><span class="fact-icon"><svg><use href="#i-database"></use></svg></span><div><span data-i18n="home.storage">Core storage</span><b data-i18n="home.localFirstValue">Local-first</b></div></div>
-      <div class="fact"><span class="fact-icon"><svg><use href="#i-link"></use></svg></span><div><span>Health Connect</span><b data-i18n="home.optional">Optional</b></div></div>
-      <div class="fact"><span class="fact-icon"><svg><use href="#i-cloud-sync"></use></svg></span><div><span data-i18n="home.googleServices">Google services</span><b data-i18n="home.optional">Optional</b></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="promo-section">
+<section class="section videos" id="videos">
   <div class="wrap">
-    <img src="./assets/promo-landscape.svg" alt="TrainPilot overview" class="promo-landscape">
+    <div class="vid-head">
+      <span class="eyebrow teal" data-i18n="vid.eyebrow">NEW · EXERCISE VIDEOS</span>
+      <h2 data-i18n="vid.title">See every move before you lift.</h2>
+      <p class="lead" data-i18n="vid.text">140 exercises, each with a preview image and a short looping video. They play offline.</p>
+    </div>
+    <div class="vid-grid">
+      <div class="duo">
+        <div class="ph"><img src="./assets/app-video.webp" alt="Arnold press video with 0.5x, 0.75x and 1x speed buttons" loading="lazy" width="560" height="1163"></div>
+        <div class="ph"><img src="./assets/app-grid.webp" alt="Exercise library with preview images in grid view" loading="lazy" width="560" height="1163"></div>
+      </div>
+      <div class="vid-points">
+        <div class="speeds" aria-hidden="true"><span>0.5×</span><span>0.75×</span><span class="on">1×</span></div>
+        <ul class="pts">
+          <li><i aria-hidden="true">▶</i><div><b data-i18n="vid.p1t">Slow it down</b> <span data-i18n="vid.p1">Check your form at 0.75× or 0.5×, in normal and full screen.</span></div></li>
+          <li><i aria-hidden="true">▦</i><div><b data-i18n="vid.p2t">Grid or list</b> <span data-i18n="vid.p2">Browse previews, then filter by muscle map or equipment.</span></div></li>
+          <li><i aria-hidden="true">⇄</i><div><b data-i18n="vid.p3t">Swap with alternatives</b> <span data-i18n="vid.p3">Pick a replacement that fits your equipment.</span></div></li>
+          <li><i aria-hidden="true">✓</i><div><b data-i18n="vid.p4t">Works offline</b> <span data-i18n="vid.p4">Videos and previews ship inside the app.</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="strip" aria-label="Exercise preview images">
+      <figure><img src="./assets/ex/barbell-back-squat.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.squat">Back squat</figcaption></figure>
+      <figure><img src="./assets/ex/bench-press.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.bench">Bench press</figcaption></figure>
+      <figure><img src="./assets/ex/pullup.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.pullup">Pull-up</figcaption></figure>
+      <figure><img src="./assets/ex/conventional-deadlift.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.deadlift">Deadlift</figcaption></figure>
+      <figure><img src="./assets/ex/kb-swing.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.kbswing">Kettlebell swing</figcaption></figure>
+      <figure><img src="./assets/ex/arnold-press.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.arnold">Arnold press</figcaption></figure>
+      <figure><img src="./assets/ex/plank.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.plank">Plank</figcaption></figure>
+      <figure><img src="./assets/ex/pushup.webp" alt="" loading="lazy" width="132" height="132"><figcaption data-i18n="ex.pushup">Push-up</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -139,10 +143,13 @@
     <div class="section-heading">
       <span class="eyebrow" data-i18n="home.insideEyebrow">INSIDE TRAINPILOT</span>
       <h2 data-i18n="home.insideTitle">A focused training workspace.</h2>
-      <p class="lead" data-i18n="home.insideText">Real screens from TrainPilot 1.4.0 on a phone and a Galaxy Watch.</p>
+      <p class="lead" data-i18n="home.insideText">Real screens from TrainPilot on a phone and a Galaxy Watch.</p>
     </div>
 
     <div class="gallery-scroll" aria-label="TrainPilot screenshots">
+      <figure class="gallery-card"><div class="gallery-viewport"><img src="./assets/app-grid.webp" alt="TrainPilot exercise library, grid view" loading="lazy"></div><figcaption data-i18n="gallery.library">Exercise library</figcaption></figure>
+      <figure class="gallery-card"><div class="gallery-viewport"><img src="./assets/app-list.webp" alt="TrainPilot exercise library, list view" loading="lazy"></div><figcaption data-i18n="gallery.libraryList">Library list</figcaption></figure>
+      <figure class="gallery-card"><div class="gallery-viewport"><img src="./assets/app-video.webp" alt="TrainPilot exercise video" loading="lazy"></div><figcaption data-i18n="gallery.video">Exercise video</figcaption></figure>
       <figure class="gallery-card"><div class="gallery-viewport"><img src="./assets/shot-home.jpg" alt="TrainPilot home" loading="lazy"></div><figcaption data-i18n="gallery.home">Home</figcaption></figure>
       <figure class="gallery-card"><div class="gallery-viewport"><img src="./assets/shot-workout-tab.jpg" alt="TrainPilot workout" loading="lazy"></div><figcaption data-i18n="gallery.workout">Workout</figcaption></figure>
       <figure class="gallery-card"><div class="gallery-viewport"><img src="./assets/shot-active-workout.jpg" alt="TrainPilot active workout" loading="lazy"></div><figcaption data-i18n="gallery.activeWorkout">Active workout</figcaption></figure>
@@ -165,19 +172,16 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="trainpilot">
   <div class="wrap">
     <div class="section-heading compact">
-      <span class="eyebrow" data-i18n="home.featuresEyebrow">FEATURES</span>
+      <span class="eyebrow" data-i18n="col.eyebrow">PLAN · TRAIN · TRACK</span>
       <h2 data-i18n="home.featuresTitle">Built for everyday training.</h2>
     </div>
-    <div class="feature-grid">
-      <article class="card"><span class="card-icon"><svg><use href="#i-calendar"></use></svg></span><h3 data-i18n="home.f1Title">Workout planning</h3><p data-i18n="home.f1Text">Create programs, run quick workouts and plan sessions on a training calendar.</p></article>
-      <article class="card"><span class="card-icon"><svg><use href="#i-journal"></use></svg></span><h3 data-i18n="home.f2Title">Progress tracking</h3><p data-i18n="home.f2Text">Keep an editable workout journal with training history, personal records and progress views.</p></article>
-      <article class="card"><span class="card-icon"><svg><use href="#i-link"></use></svg></span><h3>Health Connect</h3><p data-i18n="home.f3Text">Optionally connect permitted fitness and health signals for summaries, recovery context and training guidance.</p></article>
-      <article class="card"><span class="card-icon"><svg><use href="#i-route"></use></svg></span><h3 data-i18n="home.f4Title">Distance activities</h3><p data-i18n="home.f4Text">Use manual distance entry, timing and optional foreground GPS measurement for supported activities.</p></article>
-      <article class="card"><span class="card-icon"><svg><use href="#i-shield"></use></svg></span><h3 data-i18n="home.f5Title">Private by design</h3><p data-i18n="home.f5Text">Core workout data is stored on-device. Cloud and health integrations are optional and permission-gated.</p></article>
-      <article class="card"><span class="card-icon"><svg><use href="#i-globe"></use></svg></span><h3 data-i18n="home.f6Title">Multilingual</h3><p data-i18n="home.f6Text">Hungarian, English, German and Romanian interfaces are supported.</p></article>
+    <div class="cols">
+      <article class="col"><h3 data-i18n="col.plan">Plan</h3><ul><li data-i18n="plan.li1">Built-in and custom programs</li><li data-i18n="plan.li2">Calendar with repeating rhythm</li><li data-i18n="plan.li3">Next workout in one tap</li></ul></article>
+      <article class="col"><h3 data-i18n="col.train">Train</h3><ul><li data-i18n="train.li1">Strength, timed and outdoor GPS</li><li data-i18n="train.li2">Rest timer, RIR and set history</li><li data-i18n="train.li3">Hand over to your watch and back</li></ul></article>
+      <article class="col"><h3 data-i18n="col.track">Track</h3><ul><li data-i18n="track.li1">Editable journal and records</li><li data-i18n="track.li2">Statistics and muscle load</li><li data-i18n="track.li3">Optional Health Connect data</li></ul></article>
     </div>
   </div>
 </section>
@@ -188,6 +192,7 @@
       <span class="eyebrow" data-i18n="nav.privacy">Privacy</span>
       <h2 data-i18n="home.privacyTitle">No ads. No data sales.</h2>
       <p class="lead" data-i18n="home.privacyText">TrainPilot currently has no advertising and no developer-operated analytics/data-collection server. Optional integrations are controlled by the user.</p>
+      <div class="chips"><span>Android + Wear OS</span><span data-i18n="home.localFirstValue">Local-first</span><span>Health Connect · <span data-i18n="home.optional">Optional</span></span><span><span data-i18n="home.googleServices">Google services</span> · <span data-i18n="home.optional">Optional</span></span></div>
     </div>
     <div class="actions">
       <a class="btn primary" href="./privacy.html" data-i18n="home.readPrivacy">Read privacy policy</a>
@@ -254,7 +259,7 @@
 <footer>
   <div class="wrap footer-inner">
     <span>© 2026 TrainPilot. <span data-i18n="footer.rights">All rights reserved.</span></span>
-    <span class="small" id="app-version"><span data-i18n="footer.version">Current version</span>: TrainPilot 1.4.4 · Android 280500 · Wear OS 280502</span>
+    <span class="small" id="app-version"><span data-i18n="footer.version">Current version</span>: TrainPilot 1.7.7 · Android 285000 · Wear OS 285002</span>
     <span class="small"><span data-i18n="footer.support">Support</span>: <a href="mailto:paszia1998@gmail.com">paszia1998@gmail.com</a> · <span data-i18n="footer.noTracking">No analytics · No tracking cookies</span></span>
   </div>
 </footer>
